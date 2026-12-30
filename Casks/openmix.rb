@@ -1,6 +1,6 @@
 cask "openmix" do
-  version "1.1.0"
-  sha256 "58f8633e97b5ad4734a14e2156f1e47dc10ceeab8b2326e612266c1d941f2e25"
+  version "1.5.1"
+  sha256 "24949ebd09b373c02b14a9ab04a205f3e99680b283249799d20073c1ae54516c"
 
   url "https://github.com/Gustitolito/openmix/releases/download/v#{version}/openmix-v#{version}-aarch64-apple-darwin.dmg"
   name "OpenMix Studio"
